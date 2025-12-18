@@ -22,6 +22,8 @@ export default function App() {
       setIsLoading(true);
       setError(false);
 
+      setMovies([]);
+
       const data = await fetchMovies(query);
 
       if (data.length === 0) {
